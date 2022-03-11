@@ -16,5 +16,6 @@ Roles:
 - Arch Huang - Deployment Manager
 - Dhruv Bhatnagar - Github admin
 - Eshaan Parlikar - Technical Officer
+- Navodit Maheshwari - UI Designer/CSS
 
 ![bird_kevin](https://user-images.githubusercontent.com/48706399/157814597-abbc364e-956a-432e-a1de-038e3fdb0ed5.jpg)
