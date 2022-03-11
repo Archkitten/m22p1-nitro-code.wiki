@@ -7,3 +7,7 @@ The Project idea:
 Current features:
 * codetyper
 Brief: a place where students can practice typing codes.
+
+
+Roles:
+Michael Zhang/TKperson - scrumboard master
