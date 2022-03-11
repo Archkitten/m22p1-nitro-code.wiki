@@ -10,4 +10,4 @@ Brief: a place where students can practice typing codes.
 
 
 Roles:
-Michael Zhang/TKperson - scrumboard master
+- Michael Zhang/TKperson - scrumboard master
