@@ -1,3 +1,5 @@
+## Nitro coder
+
 The Project idea:
 * Teaching future coders about programming
 * Have different features for the website
